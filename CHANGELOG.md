@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.5](https://github.com/WTTJ/ecto_anon/compare/v0.6.4...v0.6.5) (2026-12-11)
+
+
+### Chores
+
+* **deps:** update [.github/workflows] erlang/otp (29.1.2 → 29.1.3) ([0c93507](https://github.com/WTTJ/ecto_anon/commit/0c93507f5ebce4bf09a8d63aa34edcd108396e4e))
+* **deps:** update [asdf] erlang (29.1.2 → 29.1.3) ([55c2d11](https://github.com/WTTJ/ecto_anon/commit/55c2d1103c43d12767ba9f681e58516bf91fd2db))
+* **deps:** update commitizen/commitizen docker tag to v4.20.1 ([3d929e1](https://github.com/WTTJ/ecto_anon/commit/3d929e1d3d7485b288f4e7b6702cfa94fde44b23))
+* **deps:** update elixir minor updates ([9822b5d](https://github.com/WTTJ/ecto_anon/commit/9822b5d6601e2947d0af825305e4a74252b6e523))
+
 ## [0.6.4](https://github.com/WTTJ/ecto_anon/compare/v0.6.3...v0.6.4) (2026-11-13)
 
 
